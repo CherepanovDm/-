@@ -1,0 +1,82 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: #080808;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: space-between;
+    padding: 16px 32px;
+    width: 1110px;
+    height: 70px;
+    background-color: #1b1b1b;
+    font-family:'IBM Plex Mono' Arial, Helvetica, sans-serif;
+}
+
+ul{
+    display: flex;
+    gap: 70px;
+    color: #9c9c9c;
+    list-style-type: none;
+}
+
+.icons{
+    display: flex;
+    gap: 25px;
+}
+a{
+text-decoration: none;
+color: #9c9c9c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Hero{
+    display: flex;
+    font-family: 'IBM Plex Mono' Arial, Helvetica, sans-serif;
+    background: #080808;
+    color: #9c9c9c;
+}
+
+h1{
+    color: #FFFFFF;
+}
+
+.Button_Hero{
+    background-color: #3F8E00;
+    width: 307px;
+    height: 63px;
+    border-radius: 8px;
+    color: #FFFFFF;
+    gap: 10px;
+}
+.Button_Hero::after{
+    content: '>';
+    width: 5,89;
+    height: 10;
+}
+
+.Button_Hero:hover{
+    background-color: #57b609;
+    transform: scale(1.02);
+}
+.Logos{
+    display: flex;
+    gap: 30px;
+}
+
+main{
+    background-color: #FFFFFF;
+}
+
+.About{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    margin-top: 80px;
+}
