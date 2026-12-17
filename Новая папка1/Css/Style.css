@@ -1,4 +1,6 @@
 *{
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 body{
@@ -47,17 +49,22 @@ h1{
 }
 
 .Button_Hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
     background-color: #3F8E00;
     width: 307px;
     height: 63px;
     border-radius: 8px;
     color: #FFFFFF;
+    font-weight: bold;
     gap: 10px;
 }
 .Button_Hero::after{
     content: '>';
     width: 5,89;
     height: 10;
+    font-weight: bold;
 }
 
 .Button_Hero:hover{
@@ -69,14 +76,202 @@ h1{
     gap: 30px;
 }
 
-main{
-    background-color: #FFFFFF;
-}
-
-.About{
+h2{
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-top: 10px;
+}
+.p_About{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 14px 360px;
+    color: #9c9c9c;
+}
+main{
+    display: flex;
     box-sizing: border-box;
-    margin-top: 80px;
+    background-color: #FFFFFF;
+    justify-content: center;
+    align-items: center;
+
+}
+.About{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    padding: 89px 124px; 
+}
+.Card-about1{
+display: block;
+width: 437px;
+height: 300px;
+padding: 30px 30px;
+}
+
+.Card-about2{
+display: block;
+width: 437px;
+height: 300px;
+padding: 30px 30px;
+}
+
+.button_About1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFA217;
+    color: #FFFFFF;
+    font-weight: bold;
+    width: 189,89px;
+    height: 38px;
+    padding: 24px 10px;
+    margin: 24px 10px;
+    gap: 10px;
+    border-radius: 8px;
+}
+.button_About1:hover{
+    background-color: #b97a1a;
+    transform: scale(1.02);
+}
+.button_About1::after{
+    content: '>';
+    width: 5,89;
+    height: 10;
+    font-weight: bold;
+}
+.Button_About2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000AFF;
+    color: #FFFFFF;
+    font-weight: bold;
+    width: 189,89px;
+    height: 38px;
+    padding: 24px 10px;
+    margin: 24px 10px;
+    gap: 10px;
+    border-radius: 8px;
+}
+.Button_About2:hover{
+    background-color: #080da7;
+    transform: scale(1.02);
+}
+.Button_About2::after{
+    content: '>';
+    width: 5,89;
+    height: 10;
+    font-weight: bold;
+}
+.Button_About3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #2AB090;
+    color: #FFFFFF;
+    font-weight: bold;
+    width: 189,89px;
+    height: 38px;
+    padding: 24px 10px;
+    margin: 24px 10px;
+    gap: 10px;
+    border-radius: 8px;
+}
+.Button_About3:hover{
+    background-color: #21866f;
+    transform: scale(1.02);
+}
+.Button_About3::after{
+    content: '>';
+    width: 5,89;
+    height: 10;
+    font-weight: bold;
+}
+.Testimonials{
+    display: flex;
+    background-color: #080808;
+    justify-content: center;
+    align-items: center;
+    padding: 89px 124px; 
+}
+.h2_Testimonials{
+    color: #FFFFFF;
+}
+.p_Testimonials{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #9c9c9c;
+}
+
+.card-Testimonials{
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    color: #9c9c9c;
+}
+
+.h3_Testimonials{
+    color: #FFFFFF;
+}
+
+.Courses{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFFFFF;
+    padding: 89px 124px; 
+}
+
+.h2_Courses{
+    color: #080808;
+}
+.p_Courses{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 14px 360px;
+    color: #9c9c9c;
+}
+
+section{
+    display: flex;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    justify-content: center;
+    align-items: center;
+}
+
+.Dark_section{
+    background-color: #080808;
+}
+.Button_Courses{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 139px;
+    height: 38px;
+    padding: 24px 10px;
+    margin: 24px 10px;
+    background-color: #3F8E00;
+    color: #FFFFFF;
+    font-weight: bold;
+    gap: 10px;
+    border-radius: 8px;
+}
+.Button_Courses::after{
+    content: '>';
+    width: 5,89;
+    height: 10;
+    font-weight: bold;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1b1b1b;
+    color: #9c9c9c;
 }

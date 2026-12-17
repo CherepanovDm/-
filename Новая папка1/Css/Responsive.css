@@ -1,0 +1,14 @@
+.Form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #080800;
+    padding: 89px 124px; 
+    color: #FFFFFF;
+}
+
+
+form{
+    display: block;
+
+}
